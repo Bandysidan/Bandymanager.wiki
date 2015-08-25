@@ -2,8 +2,15 @@ En roadmap över vad som är tänkt att inkluderas när, och vad som behöver g�
 
 
 # First release (0.1.0)
+##Klart
+* Huvudmeny
+* Spelarfilen genererar spelare till lagen
+* Spelarnamn kan genereras slumpmässigt beroende på land spelaren är från.
+    + Alla länder som varit med i VM samt Tjeckien har listor på minst 1 förnamn och minst 1 efternamn vardera.
 
-* Lägga till serier och slutspel
+##Att lägga till
+* Lagen ska fyllas ut med spelare om det är för få i spelarfilen.
+* serier och slutspel
     + Elitserien
     + Allsvenskan Norra
     + Allsvenskan Södra
@@ -17,7 +24,7 @@ En roadmap över vad som är tänkt att inkluderas när, och vad som behöver g�
 
 # Framtida utveckling
 
-## 0.2.0
+## 0.1.1
 * Möjligt att spela mer än en säsong
 * Juniorlag att plocka upp spelare från
 * Spelare kan lägga av mellan säsongerna
