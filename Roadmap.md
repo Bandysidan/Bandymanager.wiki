@@ -18,6 +18,7 @@ En roadmap över vad som är tänkt att inkluderas när, och vad som behöver g�
     + Superligan (Ryssland)
     + Bandyliiga (Finland)
     + Division 1 (USA)
+* Titta på tabellen
 * Ta ut laget
 * Fixa så matcher kan spelas
 * En säsong ska kunna spelas
@@ -25,6 +26,14 @@ En roadmap över vad som är tänkt att inkluderas när, och vad som behöver g�
 # Framtida utveckling
 
 ## 0.1.1
+* Spara spel
 * Möjligt att spela mer än en säsong
 * Juniorlag att plocka upp spelare från
 * Spelare kan lägga av mellan säsongerna
+* Förbättra motorn för matcher
+
+## 0.1.2
+* Fler serier
+    + Division 1 (Sverige)
+    + Division 1 (Norge)
+* Förbättra motorn för matcher
