@@ -1,1 +1,1 @@
-Välkomen till Wikin för Bandymanager på github. Bandymanager är ett managerspel i idrotten bandy, som ännu ej är färdigt att spela i.
+Välkomen till Wikin för Bandymanager på github. Bandymanager är ett managerspel i idrotten bandy, som ännu ej är färdigt att spela i. Den första versionen av nya Bandymanager kommer att släppas så fort det går att spela en hel säsong.
