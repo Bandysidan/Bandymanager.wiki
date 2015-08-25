@@ -18,7 +18,9 @@ En roadmap över vad som är tänkt att inkluderas när, och vad som behöver g�
     + Superligan (Ryssland)
     + Bandyliiga (Finland)
     + Division 1 (USA)
+* Ta ut laget
 * Fixa så matcher kan spelas
+* En säsong ska kunna spelas
 
 # Framtida utveckling
 
