@@ -5,4 +5,4 @@ Sandvikens AIKs trupp, med slumpade namn där en del spelare är från lite udda
 ![Truppen](http://i.imgur.com/IeFzPrG.jpg)
 
 Första gången jag spelat en hel säsong (utom kval/slutspel, då det inte är klart än) i nya Bandymanager
-![Tabell](http://i.imgur.com/wMxcqRz.png)
+[![Tabell](http://i.imgur.com/wMxcqRz.png)](http://i.imgur.com/wMxcqRz.png)
